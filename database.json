@@ -1129,7 +1129,7 @@
     "boxNo": "S26120200246",
     "itemCode": "10-26526-000",
     "itemName": "FRAME ﾌﾚｰﾑ (4304219)",
-    "qty": 150,
+    "qty": 33,
     "tray": 1,
     "note": "210,Tray#35,7 pcs."
   },
@@ -1210,70 +1210,7 @@
     "boxNo": "S26120200322",
     "itemCode": "10-22662-000",
     "itemName": "CLICK CAN 190 ｸﾘｯｸｶﾝ190 (GT5449F1)",
-    "qty": 144,
-    "tray": 1,
-    "note": "144,Tray #48,3pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200323",
-    "itemCode": "10-22662-000",
-    "itemName": "CLICK CAN 190 ｸﾘｯｸｶﾝ190 (GT5449F1)",
-    "qty": 144,
-    "tray": 1,
-    "note": "144,Tray #48,3pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200324",
-    "itemCode": "10-22662-000",
-    "itemName": "CLICK CAN 190 ｸﾘｯｸｶﾝ190 (GT5449F1)",
-    "qty": 144,
-    "tray": 1,
-    "note": "144,Tray #48,3pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200325",
-    "itemCode": "10-22662-000",
-    "itemName": "CLICK CAN 190 ｸﾘｯｸｶﾝ190 (GT5449F1)",
-    "qty": 144,
-    "tray": 1,
-    "note": "144,Tray #48,3pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200326",
-    "itemCode": "10-22662-000",
-    "itemName": "CLICK CAN 190 ｸﾘｯｸｶﾝ190 (GT5449F1)",
-    "qty": 144,
-    "tray": 1,
-    "note": "144,Tray #48,3pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200327",
-    "itemCode": "10-22662-000",
-    "itemName": "CLICK CAN 190 ｸﾘｯｸｶﾝ190 (GT5449F1)",
-    "qty": 144,
-    "tray": 1,
-    "note": "144,Tray #48,3pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200328",
-    "itemCode": "10-22662-000",
-    "itemName": "CLICK CAN 190 ｸﾘｯｸｶﾝ190 (GT5449F1)",
-    "qty": 144,
-    "tray": 1,
-    "note": "144,Tray #48,3pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200329",
-    "itemCode": "10-22662-000",
-    "itemName": "CLICK CAN 190 ｸﾘｯｸｶﾝ190 (GT5449F1)",
-    "qty": 60,
+    "qty": 68,
     "tray": 1,
     "note": "144,Tray #48,3pcs."
   },
@@ -1366,51 +1303,6 @@
     "qty": 6,
     "tray": 2,
     "note": "880,tray#88,11pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200420",
-    "itemCode": "10-29134-100",
-    "itemName": "MOTOR BEARING STAND 1 ﾓｰﾀ軸受台1",
-    "qty": 35,
-    "tray": 2,
-    "note": "40pcs,Tray#20,4pcs"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200421",
-    "itemCode": "10-29137-100",
-    "itemName": "MOTOR BEARING STAND 2 ﾓｰﾀ軸受台",
-    "qty": 14,
-    "tray": 2,
-    "note": "40pcs,Tray#20,4pcs"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200422",
-    "itemCode": "10-29474-100",
-    "itemName": "NOZZLE PLATE Nozzle Plate",
-    "qty": 40,
-    "tray": 2,
-    "note": "40,Tray#20,4pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200423",
-    "itemCode": "10-29474-100",
-    "itemName": "NOZZLE PLATE Nozzle Plate",
-    "qty": 40,
-    "tray": 2,
-    "note": "40,Tray#20,4pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200424",
-    "itemCode": "10-29474-100",
-    "itemName": "NOZZLE PLATE Nozzle Plate",
-    "qty": 30,
-    "tray": 2,
-    "note": "40,Tray#20,4pcs."
   },
   {
     "type": "SEA",
@@ -1669,90 +1561,9 @@
     "boxNo": "S26120200431",
     "itemCode": "10-27018-000",
     "itemName": "END CAP ｴﾝﾄﾞｷｬｯﾌﾟ(TSS-88-25-2LOS)",
-    "qty": 35,
+    "qty": 21,
     "tray": 4,
     "note": "35,Tray#35,2pcs"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200432",
-    "itemCode": "10-27018-000",
-    "itemName": "END CAP ｴﾝﾄﾞｷｬｯﾌﾟ(TSS-88-25-2LOS)",
-    "qty": 35,
-    "tray": 4,
-    "note": "35,Tray#35,2pcs"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200433",
-    "itemCode": "10-27018-000",
-    "itemName": "END CAP ｴﾝﾄﾞｷｬｯﾌﾟ(TSS-88-25-2LOS)",
-    "qty": 35,
-    "tray": 4,
-    "note": "35,Tray#35,2pcs"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200434",
-    "itemCode": "10-27018-000",
-    "itemName": "END CAP ｴﾝﾄﾞｷｬｯﾌﾟ(TSS-88-25-2LOS)",
-    "qty": 25,
-    "tray": 4,
-    "note": "35,Tray#35,2pcs"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200716",
-    "itemCode": "10-20619-110",
-    "itemName": "PARABOLOID HOLDER 放物面鏡ﾎﾙﾀﾞ",
-    "qty": 40,
-    "tray": 4,
-    "note": "40,Tray#20,2 pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200717",
-    "itemCode": "10-20619-110",
-    "itemName": "PARABOLOID HOLDER 放物面鏡ﾎﾙﾀﾞ",
-    "qty": 40,
-    "tray": 4,
-    "note": "40,Tray#20,2 pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200718",
-    "itemCode": "10-20619-110",
-    "itemName": "PARABOLOID HOLDER 放物面鏡ﾎﾙﾀﾞ",
-    "qty": 40,
-    "tray": 4,
-    "note": "40,Tray#20,2 pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200719",
-    "itemCode": "10-20619-110",
-    "itemName": "PARABOLOID HOLDER 放物面鏡ﾎﾙﾀﾞ",
-    "qty": 40,
-    "tray": 4,
-    "note": "40,Tray#20,2 pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200720",
-    "itemCode": "10-20619-110",
-    "itemName": "PARABOLOID HOLDER 放物面鏡ﾎﾙﾀﾞ",
-    "qty": 40,
-    "tray": 4,
-    "note": "40,Tray#20,2 pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200721",
-    "itemCode": "10-20619-110",
-    "itemName": "PARABOLOID HOLDER 放物面鏡ﾎﾙﾀﾞ",
-    "qty": 10,
-    "tray": 4,
-    "note": "40,Tray#20,2 pcs."
   },
   {
     "type": "SEA",
@@ -1774,48 +1585,39 @@
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200725",
-    "itemCode": "10-20619-110",
-    "itemName": "PARABOLOID HOLDER 放物面鏡ﾎﾙﾀﾞ",
-    "qty": 40,
+    "boxNo": "S26120300054",
+    "itemCode": "10-23128-200",
+    "itemName": "STAINLESS STEEL KNOB ｽﾃﾝﾚｽﾉﾌﾞ (QCTH0834-14S-A2)",
+    "qty": 264,
     "tray": 4,
-    "note": "40,Tray#20,2 pcs."
+    "note": "264pcs,Tray#88,6pcs"
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200726",
-    "itemCode": "10-20619-110",
-    "itemName": "PARABOLOID HOLDER 放物面鏡ﾎﾙﾀﾞ",
-    "qty": 40,
+    "boxNo": "S26120300055",
+    "itemCode": "10-23128-200",
+    "itemName": "STAINLESS STEEL KNOB ｽﾃﾝﾚｽﾉﾌﾞ (QCTH0834-14S-A2)",
+    "qty": 264,
     "tray": 4,
-    "note": "40,Tray#20,2 pcs."
+    "note": "264pcs,Tray#88,6pcs"
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200727",
-    "itemCode": "10-20619-110",
-    "itemName": "PARABOLOID HOLDER 放物面鏡ﾎﾙﾀﾞ",
-    "qty": 40,
+    "boxNo": "S26120300056",
+    "itemCode": "10-23128-200",
+    "itemName": "STAINLESS STEEL KNOB ｽﾃﾝﾚｽﾉﾌﾞ (QCTH0834-14S-A2)",
+    "qty": 264,
     "tray": 4,
-    "note": "40,Tray#20,2 pcs."
+    "note": "264pcs,Tray#88,6pcs"
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200728",
-    "itemCode": "10-20619-110",
-    "itemName": "PARABOLOID HOLDER 放物面鏡ﾎﾙﾀﾞ",
-    "qty": 40,
+    "boxNo": "S26120300057",
+    "itemCode": "10-23128-200",
+    "itemName": "STAINLESS STEEL KNOB ｽﾃﾝﾚｽﾉﾌﾞ (QCTH0834-14S-A2)",
+    "qty": 85,
     "tray": 4,
-    "note": "40,Tray#20,2 pcs."
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200729",
-    "itemCode": "10-20619-110",
-    "itemName": "PARABOLOID HOLDER 放物面鏡ﾎﾙﾀﾞ",
-    "qty": 40,
-    "tray": 4,
-    "note": "40,Tray#20,2 pcs."
+    "note": "264pcs,Tray#88,6pcs"
   },
   {
     "type": "SEA",
@@ -1823,8 +1625,152 @@
     "itemCode": "10-27002-120",
     "itemName": "SHAFT GUIDE ｼｬﾌﾄｶﾞｲﾄﾞ (AMWD16-WS-04)",
     "qty": 403,
-    "tray": 5,
+    "tray": 4,
     "note": "880,Tray#88, 11pcs"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300064",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300065",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300066",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300067",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300068",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300069",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300070",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300071",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300072",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300073",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300074",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300075",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300076",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300077",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300078",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 20,
+    "tray": 4,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300079",
+    "itemCode": "10-23485-110",
+    "itemName": "SPIRING BLOCK A ｽﾌﾟﾘﾝｸﾞﾌﾞﾛｯｸ(A)(1E000047924)",
+    "qty": 5,
+    "tray": 4,
+    "note": "M"
   },
   {
     "type": "SEA",
@@ -1867,79 +1813,7 @@
     "boxNo": "S26120200219",
     "itemCode": "10-28538-000",
     "itemName": "CARRIER ｷｬﾘｱ (311942*6)",
-    "qty": 40,
-    "tray": 5,
-    "note": ""
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200220",
-    "itemCode": "10-28538-000",
-    "itemName": "CARRIER ｷｬﾘｱ (311942*6)",
-    "qty": 40,
-    "tray": 5,
-    "note": ""
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200221",
-    "itemCode": "10-28538-000",
-    "itemName": "CARRIER ｷｬﾘｱ (311942*6)",
-    "qty": 40,
-    "tray": 5,
-    "note": ""
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200222",
-    "itemCode": "10-28538-000",
-    "itemName": "CARRIER ｷｬﾘｱ (311942*6)",
-    "qty": 40,
-    "tray": 5,
-    "note": ""
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200223",
-    "itemCode": "10-28538-000",
-    "itemName": "CARRIER ｷｬﾘｱ (311942*6)",
-    "qty": 40,
-    "tray": 5,
-    "note": ""
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200224",
-    "itemCode": "10-28538-000",
-    "itemName": "CARRIER ｷｬﾘｱ (311942*6)",
-    "qty": 40,
-    "tray": 5,
-    "note": ""
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200225",
-    "itemCode": "10-28538-000",
-    "itemName": "CARRIER ｷｬﾘｱ (311942*6)",
-    "qty": 40,
-    "tray": 5,
-    "note": ""
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200226",
-    "itemCode": "10-28538-000",
-    "itemName": "CARRIER ｷｬﾘｱ (311942*6)",
-    "qty": 40,
-    "tray": 5,
-    "note": ""
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200227",
-    "itemCode": "10-28538-000",
-    "itemName": "CARRIER ｷｬﾘｱ (311942*6)",
-    "qty": 17,
+    "qty": 30,
     "tray": 5,
     "note": ""
   },
@@ -2035,78 +1909,6 @@
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200046",
-    "itemCode": "10-25590-000",
-    "itemName": "HN-120 NOSE HN-120ﾉｰｽﾞ(HN10212)",
-    "qty": 10,
-    "tray": 5,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200047",
-    "itemCode": "10-25590-000",
-    "itemName": "HN-120 NOSE HN-120ﾉｰｽﾞ(HN10212)",
-    "qty": 10,
-    "tray": 5,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200048",
-    "itemCode": "10-25590-000",
-    "itemName": "HN-120 NOSE HN-120ﾉｰｽﾞ(HN10212)",
-    "qty": 10,
-    "tray": 5,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200049",
-    "itemCode": "10-25590-000",
-    "itemName": "HN-120 NOSE HN-120ﾉｰｽﾞ(HN10212)",
-    "qty": 9,
-    "tray": 5,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200065",
-    "itemCode": "10-29705-000",
-    "itemName": "NOZE ﾉｰｽﾞ",
-    "qty": 50,
-    "tray": 5,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200066",
-    "itemCode": "10-29705-000",
-    "itemName": "NOZE ﾉｰｽﾞ",
-    "qty": 50,
-    "tray": 5,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200067",
-    "itemCode": "10-29705-000",
-    "itemName": "NOZE ﾉｰｽﾞ",
-    "qty": 50,
-    "tray": 5,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200068",
-    "itemCode": "10-29705-000",
-    "itemName": "NOZE ﾉｰｽﾞ",
-    "qty": 27,
-    "tray": 5,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
     "boxNo": "S26120200069",
     "itemCode": "10-25716-000",
     "itemName": "HN-50S1(D)NOSE HN-50S1(D)ﾉｰｽﾞ (HN12438)",
@@ -2147,6 +1949,60 @@
     "itemCode": "10-21327-000",
     "itemName": "MOTOR BRACKET ﾓｰﾀﾌﾞﾗｹｯﾄ PG-A-04C-L",
     "qty": 151,
+    "tray": 5,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300058",
+    "itemCode": "10-24713-100",
+    "itemName": "HN-75N2 SENDING NAIL HN-75N2 ｵｸﾘﾂﾞﾒ (HN12371)",
+    "qty": 200,
+    "tray": 5,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300059",
+    "itemCode": "10-24713-100",
+    "itemName": "HN-75N2 SENDING NAIL HN-75N2 ｵｸﾘﾂﾞﾒ (HN12371)",
+    "qty": 100,
+    "tray": 5,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300060",
+    "itemCode": "10-24713-100",
+    "itemName": "HN-75N2 SENDING NAIL HN-75N2 ｵｸﾘﾂﾞﾒ (HN12371)",
+    "qty": 200,
+    "tray": 5,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300061",
+    "itemCode": "10-24713-100",
+    "itemName": "HN-75N2 SENDING NAIL HN-75N2 ｵｸﾘﾂﾞﾒ (HN12371)",
+    "qty": 200,
+    "tray": 5,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300062",
+    "itemCode": "10-24713-100",
+    "itemName": "HN-75N2 SENDING NAIL HN-75N2 ｵｸﾘﾂﾞﾒ (HN12371)",
+    "qty": 100,
+    "tray": 5,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300063",
+    "itemCode": "10-27031-000",
+    "itemName": "RB-515-B2C FOOK RB-515-B2C ﾌｯｸ (RB11816)",
+    "qty": 1000,
     "tray": 5,
     "note": "A"
   },
@@ -2480,15 +2336,6 @@
     "itemCode": "10-23251-000",
     "itemName": "TOP BLOCK TA-511/1638Tﾄｯﾌﾟﾌﾞﾛｯｸ (TA14616)",
     "qty": 141,
-    "tray": 6,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200318",
-    "itemCode": "10-30095-000",
-    "itemName": "KNOB ﾉﾌﾞ",
-    "qty": 300,
     "tray": 6,
     "note": "A"
   },
@@ -3682,87 +3529,6 @@
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200435",
-    "itemCode": "10-11175-100",
-    "itemName": "FRAME ZPH/Z2Hﾌﾚｰﾑ (ZPH-313)",
-    "qty": 24,
-    "tray": 10,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200436",
-    "itemCode": "10-11175-100",
-    "itemName": "FRAME ZPH/Z2Hﾌﾚｰﾑ (ZPH-313)",
-    "qty": 24,
-    "tray": 10,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200437",
-    "itemCode": "10-11175-100",
-    "itemName": "FRAME ZPH/Z2Hﾌﾚｰﾑ (ZPH-313)",
-    "qty": 24,
-    "tray": 10,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200438",
-    "itemCode": "10-11175-100",
-    "itemName": "FRAME ZPH/Z2Hﾌﾚｰﾑ (ZPH-313)",
-    "qty": 24,
-    "tray": 10,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200439",
-    "itemCode": "10-11175-100",
-    "itemName": "FRAME ZPH/Z2Hﾌﾚｰﾑ (ZPH-313)",
-    "qty": 24,
-    "tray": 10,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200440",
-    "itemCode": "10-11175-100",
-    "itemName": "FRAME ZPH/Z2Hﾌﾚｰﾑ (ZPH-313)",
-    "qty": 24,
-    "tray": 10,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200441",
-    "itemCode": "10-11175-100",
-    "itemName": "FRAME ZPH/Z2Hﾌﾚｰﾑ (ZPH-313)",
-    "qty": 24,
-    "tray": 10,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200442",
-    "itemCode": "10-11175-100",
-    "itemName": "FRAME ZPH/Z2Hﾌﾚｰﾑ (ZPH-313)",
-    "qty": 24,
-    "tray": 10,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200443",
-    "itemCode": "10-11175-100",
-    "itemName": "FRAME ZPH/Z2Hﾌﾚｰﾑ (ZPH-313)",
-    "qty": 8,
-    "tray": 10,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
     "boxNo": "S26120200486",
     "itemCode": "10-25463-100",
     "itemName": "CAP(TWIN-ENGINE PLANE) ｷｬｯﾌﾟ(双発)",
@@ -3920,6 +3686,69 @@
     "itemCode": "10-10920-000",
     "itemName": "BAR BAR (REU 3302 20F)",
     "qty": 175,
+    "tray": 10,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300047",
+    "itemCode": "10-05268-100",
+    "itemName": "ELEMENT SUPPORTER ELEMENT,SUPPORTER(J2725-59010-00",
+    "qty": 150,
+    "tray": 10,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300048",
+    "itemCode": "10-05268-100",
+    "itemName": "ELEMENT SUPPORTER ELEMENT,SUPPORTER(J2725-59010-00",
+    "qty": 150,
+    "tray": 10,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300049",
+    "itemCode": "10-05268-100",
+    "itemName": "ELEMENT SUPPORTER ELEMENT,SUPPORTER(J2725-59010-00",
+    "qty": 150,
+    "tray": 10,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300050",
+    "itemCode": "10-05268-100",
+    "itemName": "ELEMENT SUPPORTER ELEMENT,SUPPORTER(J2725-59010-00",
+    "qty": 150,
+    "tray": 10,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300051",
+    "itemCode": "10-05268-100",
+    "itemName": "ELEMENT SUPPORTER ELEMENT,SUPPORTER(J2725-59010-00",
+    "qty": 150,
+    "tray": 10,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300052",
+    "itemCode": "10-05268-100",
+    "itemName": "ELEMENT SUPPORTER ELEMENT,SUPPORTER(J2725-59010-00",
+    "qty": 150,
+    "tray": 10,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300053",
+    "itemCode": "10-05268-100",
+    "itemName": "ELEMENT SUPPORTER ELEMENT,SUPPORTER(J2725-59010-00",
+    "qty": 100,
     "tray": 10,
     "note": "A"
   },
@@ -4091,42 +3920,6 @@
     "itemCode": "10-12057-000",
     "itemName": "FINGER HOLDER YBM-640V ﾌｨﾝｶﾞｰﾎﾙﾀﾞｰ",
     "qty": 24,
-    "tray": 11,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200550",
-    "itemCode": "10-12057-000",
-    "itemName": "FINGER HOLDER YBM-640V ﾌｨﾝｶﾞｰﾎﾙﾀﾞｰ",
-    "qty": 24,
-    "tray": 11,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200551",
-    "itemCode": "10-12057-000",
-    "itemName": "FINGER HOLDER YBM-640V ﾌｨﾝｶﾞｰﾎﾙﾀﾞｰ",
-    "qty": 24,
-    "tray": 11,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200552",
-    "itemCode": "10-12057-000",
-    "itemName": "FINGER HOLDER YBM-640V ﾌｨﾝｶﾞｰﾎﾙﾀﾞｰ",
-    "qty": 24,
-    "tray": 11,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200553",
-    "itemCode": "10-12057-000",
-    "itemName": "FINGER HOLDER YBM-640V ﾌｨﾝｶﾞｰﾎﾙﾀﾞｰ",
-    "qty": 2,
     "tray": 11,
     "note": "A"
   },
@@ -4531,7 +4324,7 @@
     "boxNo": "S26120200688",
     "itemCode": "10-04688-110",
     "itemName": "STOPPER ｽﾄｯﾊﾟ(YT03M01067P1)",
-    "qty": 53,
+    "qty": 51,
     "tray": 12,
     "note": "A"
   },
@@ -5122,6 +4915,105 @@
   },
   {
     "type": "SEA",
+    "boxNo": "S26120300036",
+    "itemCode": "10-05940-000",
+    "itemName": "MANIFOLD BODY 30 ﾏﾆﾎｰﾙﾄﾞﾎﾞﾃﾞｨ(VVCW30-1)",
+    "qty": 100,
+    "tray": 14,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300037",
+    "itemCode": "10-29106-000",
+    "itemName": "SHAFT CUTTER LH SHAFT,CUTTER LH (J1305-03130-00)",
+    "qty": 192,
+    "tray": 14,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300038",
+    "itemCode": "10-29106-000",
+    "itemName": "SHAFT CUTTER LH SHAFT,CUTTER LH (J1305-03130-00)",
+    "qty": 108,
+    "tray": 14,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300039",
+    "itemCode": "10-29535-000",
+    "itemName": "HN-90N7D-G DOOR HN-90N7(D)-G ﾄﾞｱ",
+    "qty": 72,
+    "tray": 14,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300040",
+    "itemCode": "10-29535-000",
+    "itemName": "HN-90N7D-G DOOR HN-90N7(D)-G ﾄﾞｱ",
+    "qty": 72,
+    "tray": 14,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300041",
+    "itemCode": "10-29535-000",
+    "itemName": "HN-90N7D-G DOOR HN-90N7(D)-G ﾄﾞｱ",
+    "qty": 72,
+    "tray": 14,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300042",
+    "itemCode": "10-29535-000",
+    "itemName": "HN-90N7D-G DOOR HN-90N7(D)-G ﾄﾞｱ",
+    "qty": 72,
+    "tray": 14,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300043",
+    "itemCode": "10-29535-000",
+    "itemName": "HN-90N7D-G DOOR HN-90N7(D)-G ﾄﾞｱ",
+    "qty": 72,
+    "tray": 14,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300044",
+    "itemCode": "10-29535-000",
+    "itemName": "HN-90N7D-G DOOR HN-90N7(D)-G ﾄﾞｱ",
+    "qty": 72,
+    "tray": 14,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300045",
+    "itemCode": "10-29535-000",
+    "itemName": "HN-90N7D-G DOOR HN-90N7(D)-G ﾄﾞｱ",
+    "qty": 68,
+    "tray": 14,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120300046",
+    "itemCode": "10-24713-100",
+    "itemName": "HN-75N2 SENDING NAIL HN-75N2 ｵｸﾘﾂﾞﾒ (HN12371)",
+    "qty": 153,
+    "tray": 14,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
     "boxNo": "S26120200357",
     "itemCode": "10-06947-100",
     "itemName": "STAINLESS BODY AD,AP,ADK,APK21-50Fﾎﾞﾃﾞｨ",
@@ -5575,79 +5467,7 @@
     "boxNo": "S26120200500",
     "itemCode": "10-23310-000",
     "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 7,
-    "tray": 16,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200501",
-    "itemCode": "10-23310-000",
-    "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 7,
-    "tray": 16,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200502",
-    "itemCode": "10-23310-000",
-    "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 7,
-    "tray": 16,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200503",
-    "itemCode": "10-23310-000",
-    "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 7,
-    "tray": 16,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200504",
-    "itemCode": "10-23310-000",
-    "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 7,
-    "tray": 16,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200505",
-    "itemCode": "10-23310-000",
-    "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 7,
-    "tray": 16,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200506",
-    "itemCode": "10-23310-000",
-    "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 7,
-    "tray": 16,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200507",
-    "itemCode": "10-23310-000",
-    "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 7,
-    "tray": 16,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200508",
-    "itemCode": "10-23310-000",
-    "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 5,
+    "qty": 6,
     "tray": 16,
     "note": "M"
   },
@@ -5918,96 +5738,6 @@
     "itemCode": "10-23385-000",
     "itemName": "MH-17S DIE (R) MH-17S ﾀﾞｲｽ(R)",
     "qty": 180,
-    "tray": 17,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200117",
-    "itemCode": "10-23385-000",
-    "itemName": "MH-17S DIE (R) MH-17S ﾀﾞｲｽ(R)",
-    "qty": 180,
-    "tray": 17,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200118",
-    "itemCode": "10-23385-000",
-    "itemName": "MH-17S DIE (R) MH-17S ﾀﾞｲｽ(R)",
-    "qty": 180,
-    "tray": 17,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200119",
-    "itemCode": "10-23385-000",
-    "itemName": "MH-17S DIE (R) MH-17S ﾀﾞｲｽ(R)",
-    "qty": 180,
-    "tray": 17,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200120",
-    "itemCode": "10-23385-000",
-    "itemName": "MH-17S DIE (R) MH-17S ﾀﾞｲｽ(R)",
-    "qty": 180,
-    "tray": 17,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200121",
-    "itemCode": "10-23385-000",
-    "itemName": "MH-17S DIE (R) MH-17S ﾀﾞｲｽ(R)",
-    "qty": 180,
-    "tray": 17,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200122",
-    "itemCode": "10-23385-000",
-    "itemName": "MH-17S DIE (R) MH-17S ﾀﾞｲｽ(R)",
-    "qty": 180,
-    "tray": 17,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200123",
-    "itemCode": "10-23385-000",
-    "itemName": "MH-17S DIE (R) MH-17S ﾀﾞｲｽ(R)",
-    "qty": 180,
-    "tray": 17,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200124",
-    "itemCode": "10-23385-000",
-    "itemName": "MH-17S DIE (R) MH-17S ﾀﾞｲｽ(R)",
-    "qty": 180,
-    "tray": 17,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200125",
-    "itemCode": "10-23385-000",
-    "itemName": "MH-17S DIE (R) MH-17S ﾀﾞｲｽ(R)",
-    "qty": 180,
-    "tray": 17,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200126",
-    "itemCode": "10-23385-000",
-    "itemName": "MH-17S DIE (R) MH-17S ﾀﾞｲｽ(R)",
-    "qty": 160,
     "tray": 17,
     "note": "M"
   },
@@ -6845,42 +6575,6 @@
     "itemCode": "10-20375-100",
     "itemName": "TAKE UP HANGER JBH ﾃｰｸｱｯﾌﾟﾊﾝｶﾞｰ(JBH-024-011)",
     "qty": 35,
-    "tray": 19,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200410",
-    "itemCode": "10-20375-100",
-    "itemName": "TAKE UP HANGER JBH ﾃｰｸｱｯﾌﾟﾊﾝｶﾞｰ(JBH-024-011)",
-    "qty": 35,
-    "tray": 19,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200411",
-    "itemCode": "10-20375-100",
-    "itemName": "TAKE UP HANGER JBH ﾃｰｸｱｯﾌﾟﾊﾝｶﾞｰ(JBH-024-011)",
-    "qty": 35,
-    "tray": 19,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200412",
-    "itemCode": "10-20375-100",
-    "itemName": "TAKE UP HANGER JBH ﾃｰｸｱｯﾌﾟﾊﾝｶﾞｰ(JBH-024-011)",
-    "qty": 35,
-    "tray": 19,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200413",
-    "itemCode": "10-20375-100",
-    "itemName": "TAKE UP HANGER JBH ﾃｰｸｱｯﾌﾟﾊﾝｶﾞｰ(JBH-024-011)",
-    "qty": 20,
     "tray": 19,
     "note": "M"
   },
