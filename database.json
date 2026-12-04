@@ -1211,7 +1211,7 @@
     "itemCode": "10-22662-000",
     "itemName": "CLICK CAN 190 ｸﾘｯｸｶﾝ190 (GT5449F1)",
     "qty": 68,
-    "tray": 1,
+    "tray": "-",
     "note": "144,Tray #48,3pcs."
   },
   {
@@ -1561,7 +1561,7 @@
     "boxNo": "S26120200431",
     "itemCode": "10-27018-000",
     "itemName": "END CAP ｴﾝﾄﾞｷｬｯﾌﾟ(TSS-88-25-2LOS)",
-    "qty": 21,
+    "qty": 10,
     "tray": 4,
     "note": "35,Tray#35,2pcs"
   },
@@ -1624,7 +1624,7 @@
     "boxNo": "S26120200724",
     "itemCode": "10-27002-120",
     "itemName": "SHAFT GUIDE ｼｬﾌﾄｶﾞｲﾄﾞ (AMWD16-WS-04)",
-    "qty": 403,
+    "qty": 237,
     "tray": 4,
     "note": "880,Tray#88, 11pcs"
   },
@@ -2071,15 +2071,6 @@
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200088",
-    "itemCode": "10-28662-000",
-    "itemName": "RB443T CE PLANET CAGE RB443T(CE)ﾌﾟﾗﾈｯﾄｹｰｼﾞ(RB13140)",
-    "qty": 114,
-    "tray": 6,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
     "boxNo": "S26120200089",
     "itemCode": "10-21460-000",
     "itemName": "BEARING BRACKET ﾍﾞｱﾘﾝｸﾞﾌﾞﾗｹｯﾄ SSA-A-03F-L",
@@ -2335,7 +2326,7 @@
     "boxNo": "S26120200317",
     "itemCode": "10-23251-000",
     "itemName": "TOP BLOCK TA-511/1638Tﾄｯﾌﾟﾌﾞﾛｯｸ (TA14616)",
-    "qty": 141,
+    "qty": 131,
     "tray": 6,
     "note": "A"
   },
@@ -2354,6 +2345,15 @@
     "itemCode": "10-27840-000",
     "itemName": "RATCHET ﾗﾁｪｯﾄ(P2S300102a)",
     "qty": 200,
+    "tray": 6,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120400007",
+    "itemCode": "10-28662-000",
+    "itemName": "RB443T CE PLANET CAGE RB443T(CE)ﾌﾟﾗﾈｯﾄｹｰｼﾞ(RB13140)",
+    "qty": 113,
     "tray": 6,
     "note": "A"
   },
@@ -2485,33 +2485,6 @@
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200188",
-    "itemCode": "10-27017-000",
-    "itemName": "BODY ﾎﾞﾃﾞｨ(TSS-88-25-1LOS)",
-    "qty": 28,
-    "tray": 7,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200189",
-    "itemCode": "10-27017-000",
-    "itemName": "BODY ﾎﾞﾃﾞｨ(TSS-88-25-1LOS)",
-    "qty": 28,
-    "tray": 7,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200190",
-    "itemCode": "10-27017-000",
-    "itemName": "BODY ﾎﾞﾃﾞｨ(TSS-88-25-1LOS)",
-    "qty": 4,
-    "tray": 7,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
     "boxNo": "S26120200191",
     "itemCode": "10-27687-000",
     "itemName": "CASE ｹｰｽ",
@@ -2551,43 +2524,7 @@
     "boxNo": "S26120200195",
     "itemCode": "10-27687-000",
     "itemName": "CASE ｹｰｽ",
-    "qty": 60,
-    "tray": 7,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200196",
-    "itemCode": "10-27687-000",
-    "itemName": "CASE ｹｰｽ",
-    "qty": 60,
-    "tray": 7,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200197",
-    "itemCode": "10-27687-000",
-    "itemName": "CASE ｹｰｽ",
-    "qty": 60,
-    "tray": 7,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200198",
-    "itemCode": "10-27687-000",
-    "itemName": "CASE ｹｰｽ",
-    "qty": 60,
-    "tray": 7,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200199",
-    "itemCode": "10-27687-000",
-    "itemName": "CASE ｹｰｽ",
-    "qty": 20,
+    "qty": 50,
     "tray": 7,
     "note": "A"
   },
@@ -2714,6 +2651,15 @@
     "itemCode": "10-05526-000",
     "itemName": "FRANGE25 ﾌﾗﾝｼﾞ25(7475246401)",
     "qty": 40,
+    "tray": 7,
+    "note": "A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120400008",
+    "itemCode": "10-27017-000",
+    "itemName": "BODY ﾎﾞﾃﾞｨ(TSS-88-25-1LOS)",
+    "qty": 14,
     "tray": 7,
     "note": "A"
   },
@@ -2900,78 +2846,6 @@
   {
     "type": "SEA",
     "boxNo": "S26120200289",
-    "itemCode": "10-02422-000",
-    "itemName": "DRAIN PLATE ﾄﾞﾚﾝﾌﾟﾚ-ﾄ",
-    "qty": 100,
-    "tray": 8,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200290",
-    "itemCode": "10-02422-000",
-    "itemName": "DRAIN PLATE ﾄﾞﾚﾝﾌﾟﾚ-ﾄ",
-    "qty": 100,
-    "tray": 8,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200291",
-    "itemCode": "10-02422-000",
-    "itemName": "DRAIN PLATE ﾄﾞﾚﾝﾌﾟﾚ-ﾄ",
-    "qty": 100,
-    "tray": 8,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200292",
-    "itemCode": "10-02422-000",
-    "itemName": "DRAIN PLATE ﾄﾞﾚﾝﾌﾟﾚ-ﾄ",
-    "qty": 100,
-    "tray": 8,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200293",
-    "itemCode": "10-02422-000",
-    "itemName": "DRAIN PLATE ﾄﾞﾚﾝﾌﾟﾚ-ﾄ",
-    "qty": 100,
-    "tray": 8,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200294",
-    "itemCode": "10-02422-000",
-    "itemName": "DRAIN PLATE ﾄﾞﾚﾝﾌﾟﾚ-ﾄ",
-    "qty": 100,
-    "tray": 8,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200295",
-    "itemCode": "10-02422-000",
-    "itemName": "DRAIN PLATE ﾄﾞﾚﾝﾌﾟﾚ-ﾄ",
-    "qty": 100,
-    "tray": 8,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200296",
-    "itemCode": "10-02422-000",
-    "itemName": "DRAIN PLATE ﾄﾞﾚﾝﾌﾟﾚ-ﾄ",
-    "qty": 100,
-    "tray": 8,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200297",
     "itemCode": "10-02422-000",
     "itemName": "DRAIN PLATE ﾄﾞﾚﾝﾌﾟﾚ-ﾄ",
     "qty": 100,
@@ -4177,78 +4051,6 @@
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200578",
-    "itemCode": "10-21003-000",
-    "itemName": "GRIPPER NAIL IN1 ｸﾞﾘｯﾊﾟﾂﾒ-IN1(T=25.7) 2M07838",
-    "qty": 62,
-    "tray": 12,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200598",
-    "itemCode": "10-25224-000",
-    "itemName": "CLIP BODY ｸﾘｯﾌﾟﾎﾞﾃﾞｨ (2T-0360-5)",
-    "qty": 10,
-    "tray": 12,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200599",
-    "itemCode": "10-25224-000",
-    "itemName": "CLIP BODY ｸﾘｯﾌﾟﾎﾞﾃﾞｨ (2T-0360-5)",
-    "qty": 10,
-    "tray": 12,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200600",
-    "itemCode": "10-25224-000",
-    "itemName": "CLIP BODY ｸﾘｯﾌﾟﾎﾞﾃﾞｨ (2T-0360-5)",
-    "qty": 10,
-    "tray": 12,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200601",
-    "itemCode": "10-25224-000",
-    "itemName": "CLIP BODY ｸﾘｯﾌﾟﾎﾞﾃﾞｨ (2T-0360-5)",
-    "qty": 10,
-    "tray": 12,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200602",
-    "itemCode": "10-25224-000",
-    "itemName": "CLIP BODY ｸﾘｯﾌﾟﾎﾞﾃﾞｨ (2T-0360-5)",
-    "qty": 10,
-    "tray": 12,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200603",
-    "itemCode": "10-25224-000",
-    "itemName": "CLIP BODY ｸﾘｯﾌﾟﾎﾞﾃﾞｨ (2T-0360-5)",
-    "qty": 10,
-    "tray": 12,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200604",
-    "itemCode": "10-25224-000",
-    "itemName": "CLIP BODY ｸﾘｯﾌﾟﾎﾞﾃﾞｨ (2T-0360-5)",
-    "qty": 6,
-    "tray": 12,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
     "boxNo": "S26120200606",
     "itemCode": "10-27037-000",
     "itemName": "N55 SEND NAIL N55 ｵｸﾘﾂﾞﾒ (CN31875)",
@@ -4297,25 +4099,7 @@
     "boxNo": "S26120200611",
     "itemCode": "10-05298-000",
     "itemName": "ECCENTRIC RING ﾍﾝｼﾝﾘﾝｸﾞ(TQ04296-0)",
-    "qty": 40,
-    "tray": 12,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200612",
-    "itemCode": "10-05298-000",
-    "itemName": "ECCENTRIC RING ﾍﾝｼﾝﾘﾝｸﾞ(TQ04296-0)",
-    "qty": 40,
-    "tray": 12,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200613",
-    "itemCode": "10-05298-000",
-    "itemName": "ECCENTRIC RING ﾍﾝｼﾝﾘﾝｸﾞ(TQ04296-0)",
-    "qty": 10,
+    "qty": 29,
     "tray": 12,
     "note": "A"
   },
@@ -4375,25 +4159,43 @@
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200301",
-    "itemCode": "10-30008-000",
-    "itemName": "TACK PRESSER ﾀｯｸﾌﾟﾚｯｻｰ",
-    "qty": 900,
+    "boxNo": "S26120200415",
+    "itemCode": "10-29587-100",
+    "itemName": "MOBILE FRAME 1 CLAW 可動ﾌﾚｰﾑ1爪",
+    "qty": 140,
     "tray": 12,
     "note": "#N/A"
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200302",
+    "boxNo": "S26120400001",
     "itemCode": "10-30008-000",
     "itemName": "TACK PRESSER ﾀｯｸﾌﾟﾚｯｻｰ",
-    "qty": 900,
+    "qty": 600,
     "tray": 12,
     "note": "#N/A"
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200303",
+    "boxNo": "S26120400002",
+    "itemCode": "10-30008-000",
+    "itemName": "TACK PRESSER ﾀｯｸﾌﾟﾚｯｻｰ",
+    "qty": 600,
+    "tray": 12,
+    "note": "#N/A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120400003",
+    "itemCode": "10-30008-000",
+    "itemName": "TACK PRESSER ﾀｯｸﾌﾟﾚｯｻｰ",
+    "qty": 600,
+    "tray": 12,
+    "note": "#N/A"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120400004",
     "itemCode": "10-30008-000",
     "itemName": "TACK PRESSER ﾀｯｸﾌﾟﾚｯｻｰ",
     "qty": 200,
@@ -4402,12 +4204,12 @@
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200415",
-    "itemCode": "10-29587-100",
-    "itemName": "MOBILE FRAME 1 CLAW 可動ﾌﾚｰﾑ1爪",
-    "qty": 140,
+    "boxNo": "S26120400009",
+    "itemCode": "10-21003-000",
+    "itemName": "GRIPPER NAIL IN1 ｸﾞﾘｯﾊﾟﾂﾒ-IN1(T=25.7) 2M07838",
+    "qty": 56,
     "tray": 12,
-    "note": "#N/A"
+    "note": "A"
   },
   {
     "type": "SEA",
@@ -4942,69 +4744,6 @@
   },
   {
     "type": "SEA",
-    "boxNo": "S26120300039",
-    "itemCode": "10-29535-000",
-    "itemName": "HN-90N7D-G DOOR HN-90N7(D)-G ﾄﾞｱ",
-    "qty": 72,
-    "tray": 14,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120300040",
-    "itemCode": "10-29535-000",
-    "itemName": "HN-90N7D-G DOOR HN-90N7(D)-G ﾄﾞｱ",
-    "qty": 72,
-    "tray": 14,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120300041",
-    "itemCode": "10-29535-000",
-    "itemName": "HN-90N7D-G DOOR HN-90N7(D)-G ﾄﾞｱ",
-    "qty": 72,
-    "tray": 14,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120300042",
-    "itemCode": "10-29535-000",
-    "itemName": "HN-90N7D-G DOOR HN-90N7(D)-G ﾄﾞｱ",
-    "qty": 72,
-    "tray": 14,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120300043",
-    "itemCode": "10-29535-000",
-    "itemName": "HN-90N7D-G DOOR HN-90N7(D)-G ﾄﾞｱ",
-    "qty": 72,
-    "tray": 14,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120300044",
-    "itemCode": "10-29535-000",
-    "itemName": "HN-90N7D-G DOOR HN-90N7(D)-G ﾄﾞｱ",
-    "qty": 72,
-    "tray": 14,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120300045",
-    "itemCode": "10-29535-000",
-    "itemName": "HN-90N7D-G DOOR HN-90N7(D)-G ﾄﾞｱ",
-    "qty": 68,
-    "tray": 14,
-    "note": "A"
-  },
-  {
-    "type": "SEA",
     "boxNo": "S26120300046",
     "itemCode": "10-24713-100",
     "itemName": "HN-75N2 SENDING NAIL HN-75N2 ｵｸﾘﾂﾞﾒ (HN12371)",
@@ -5419,60 +5158,6 @@
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200495",
-    "itemCode": "10-23310-000",
-    "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 7,
-    "tray": 16,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200496",
-    "itemCode": "10-23310-000",
-    "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 7,
-    "tray": 16,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200497",
-    "itemCode": "10-23310-000",
-    "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 7,
-    "tray": 16,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200498",
-    "itemCode": "10-23310-000",
-    "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 7,
-    "tray": 16,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200499",
-    "itemCode": "10-23310-000",
-    "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 7,
-    "tray": 16,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200500",
-    "itemCode": "10-23310-000",
-    "itemName": "HAC HANDLE HACﾊﾝﾄﾞﾙ (01T79745)",
-    "qty": 6,
-    "tray": 16,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
     "boxNo": "S26120200050",
     "itemCode": "10-26368-000",
     "itemName": "GS738C2NOSE GS738C2ﾉｰｽﾞ(GN12438)",
@@ -5698,15 +5383,6 @@
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200080",
-    "itemCode": "10-26368-000",
-    "itemName": "GS738C2NOSE GS738C2ﾉｰｽﾞ(GN12438)",
-    "qty": 10,
-    "tray": 17,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
     "boxNo": "S26120200113",
     "itemCode": "10-23385-000",
     "itemName": "MH-17S DIE (R) MH-17S ﾀﾞｲｽ(R)",
@@ -5833,15 +5509,6 @@
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200238",
-    "itemCode": "10-28611-000",
-    "itemName": "ADJUSTMENT STAND 調節台(0026427_01_1L)",
-    "qty": 68,
-    "tray": 17,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
     "boxNo": "S26120200181",
     "itemCode": "10-28680-000",
     "itemName": "BLIND BRACKET SS KEY TYPE AFTER Blind Bracket SS Key(Type After)(H1880-00)",
@@ -5855,6 +5522,15 @@
     "itemCode": "10-28680-000",
     "itemName": "BLIND BRACKET SS KEY TYPE AFTER Blind Bracket SS Key(Type After)(H1880-00)",
     "qty": 2000,
+    "tray": 17,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120400006",
+    "itemCode": "10-26368-000",
+    "itemName": "GS738C2NOSE GS738C2ﾉｰｽﾞ(GN12438)",
+    "qty": 9,
     "tray": 17,
     "note": "M"
   },
@@ -6430,7 +6106,7 @@
     "boxNo": "S26120200308",
     "itemCode": "10-22069-000",
     "itemName": "STOPPER (F) 固定ｽﾄｯﾊﾟｰ(下)（GFT0036MA)",
-    "qty": 50,
+    "qty": 11,
     "tray": 19,
     "note": "M"
   },
@@ -6922,114 +6598,6 @@
   },
   {
     "type": "SEA",
-    "boxNo": "S26120200704",
-    "itemCode": "40-00654-120",
-    "itemName": "CYLINDER COVER 2LH1/4 ｼﾘﾝﾀﾞｰｶﾊﾞｰ 2LH1/4(GZ-65250)",
-    "qty": 28,
-    "tray": 20,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200705",
-    "itemCode": "40-00654-120",
-    "itemName": "CYLINDER COVER 2LH1/4 ｼﾘﾝﾀﾞｰｶﾊﾞｰ 2LH1/4(GZ-65250)",
-    "qty": 28,
-    "tray": 20,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200706",
-    "itemCode": "40-00654-120",
-    "itemName": "CYLINDER COVER 2LH1/4 ｼﾘﾝﾀﾞｰｶﾊﾞｰ 2LH1/4(GZ-65250)",
-    "qty": 28,
-    "tray": 20,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200707",
-    "itemCode": "40-00654-120",
-    "itemName": "CYLINDER COVER 2LH1/4 ｼﾘﾝﾀﾞｰｶﾊﾞｰ 2LH1/4(GZ-65250)",
-    "qty": 28,
-    "tray": 20,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200708",
-    "itemCode": "40-00654-120",
-    "itemName": "CYLINDER COVER 2LH1/4 ｼﾘﾝﾀﾞｰｶﾊﾞｰ 2LH1/4(GZ-65250)",
-    "qty": 28,
-    "tray": 20,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200709",
-    "itemCode": "40-00654-120",
-    "itemName": "CYLINDER COVER 2LH1/4 ｼﾘﾝﾀﾞｰｶﾊﾞｰ 2LH1/4(GZ-65250)",
-    "qty": 28,
-    "tray": 20,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200710",
-    "itemCode": "40-00654-120",
-    "itemName": "CYLINDER COVER 2LH1/4 ｼﾘﾝﾀﾞｰｶﾊﾞｰ 2LH1/4(GZ-65250)",
-    "qty": 28,
-    "tray": 20,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200711",
-    "itemCode": "40-00654-120",
-    "itemName": "CYLINDER COVER 2LH1/4 ｼﾘﾝﾀﾞｰｶﾊﾞｰ 2LH1/4(GZ-65250)",
-    "qty": 28,
-    "tray": 20,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200712",
-    "itemCode": "40-00654-120",
-    "itemName": "CYLINDER COVER 2LH1/4 ｼﾘﾝﾀﾞｰｶﾊﾞｰ 2LH1/4(GZ-65250)",
-    "qty": 28,
-    "tray": 20,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200713",
-    "itemCode": "40-00654-120",
-    "itemName": "CYLINDER COVER 2LH1/4 ｼﾘﾝﾀﾞｰｶﾊﾞｰ 2LH1/4(GZ-65250)",
-    "qty": 28,
-    "tray": 20,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200714",
-    "itemCode": "40-00654-120",
-    "itemName": "CYLINDER COVER 2LH1/4 ｼﾘﾝﾀﾞｰｶﾊﾞｰ 2LH1/4(GZ-65250)",
-    "qty": 28,
-    "tray": 20,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
-    "boxNo": "S26120200715",
-    "itemCode": "40-00654-120",
-    "itemName": "CYLINDER COVER 2LH1/4 ｼﾘﾝﾀﾞｰｶﾊﾞｰ 2LH1/4(GZ-65250)",
-    "qty": 16,
-    "tray": 20,
-    "note": "M"
-  },
-  {
-    "type": "SEA",
     "boxNo": "S26120200730",
     "itemCode": "10-22505-130",
     "itemName": "CAM CASE カムケース",
@@ -7250,6 +6818,15 @@
     "itemCode": "10-20434-110",
     "itemName": "CAM SHAFT ｶﾑｼｬﾌﾄ (QLSWC200R-03)",
     "qty": 105,
+    "tray": 20,
+    "note": "M"
+  },
+  {
+    "type": "SEA",
+    "boxNo": "S26120400010",
+    "itemCode": "40-00654-120",
+    "itemName": "CYLINDER COVER 2LH1/4 ｼﾘﾝﾀﾞｰｶﾊﾞｰ 2LH1/4(GZ-65250)",
+    "qty": 25,
     "tray": 20,
     "note": "M"
   }
