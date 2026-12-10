@@ -13623,7 +13623,7 @@
     "note": "M"
   },
   {
-    "basketNo": "",
+    "basketNo": 21,
     "boxNo": "S26120900136",
     "cjcShipNo": "",
     "itemCode": "10-30305-000",
@@ -13638,11 +13638,11 @@
     "basketType": "",
     "type": "SEA",
     "qty": "650",
-    "tray": "-",
+    "tray": 21,
     "note": ""
   },
   {
-    "basketNo": "",
+    "basketNo": 21,
     "boxNo": "S26120900137",
     "cjcShipNo": "",
     "itemCode": "10-30305-000",
@@ -13657,11 +13657,11 @@
     "basketType": "",
     "type": "SEA",
     "qty": "650",
-    "tray": "-",
+    "tray": 21,
     "note": ""
   },
   {
-    "basketNo": "",
+    "basketNo": 21,
     "boxNo": "S26120900138",
     "cjcShipNo": "",
     "itemCode": "10-30305-000",
@@ -13676,11 +13676,11 @@
     "basketType": "",
     "type": "SEA",
     "qty": "650",
-    "tray": "-",
+    "tray": 21,
     "note": ""
   },
   {
-    "basketNo": "",
+    "basketNo": 21,
     "boxNo": "S26120900139",
     "cjcShipNo": "",
     "itemCode": "10-30305-000",
@@ -13695,11 +13695,11 @@
     "basketType": "",
     "type": "SEA",
     "qty": "50",
-    "tray": "-",
+    "tray": 21,
     "note": ""
   },
   {
-    "basketNo": "",
+    "basketNo": 21,
     "boxNo": "S26120900342",
     "cjcShipNo": "",
     "itemCode": "10-30417-000",
@@ -13714,11 +13714,11 @@
     "basketType": "",
     "type": "SEA",
     "qty": "40",
-    "tray": "-",
+    "tray": 21,
     "note": ""
   },
   {
-    "basketNo": "",
+    "basketNo": 21,
     "boxNo": "S26120900616",
     "cjcShipNo": "",
     "itemCode": "10-26345-100",
@@ -13733,11 +13733,11 @@
     "basketType": "",
     "type": "SEA",
     "qty": "35",
-    "tray": "-",
+    "tray": 21,
     "note": ""
   },
   {
-    "basketNo": "",
+    "basketNo": 21,
     "boxNo": "S26120900617",
     "cjcShipNo": "",
     "itemCode": "10-26345-100",
@@ -13752,11 +13752,11 @@
     "basketType": "",
     "type": "SEA",
     "qty": "13",
-    "tray": "-",
+    "tray": 21,
     "note": ""
   },
   {
-    "basketNo": "",
+    "basketNo": 21,
     "boxNo": "S26120900694",
     "cjcShipNo": "",
     "itemCode": "10-26345-100",
@@ -13771,11 +13771,11 @@
     "basketType": "",
     "type": "SEA",
     "qty": "35",
-    "tray": "-",
+    "tray": 21,
     "note": ""
   },
   {
-    "basketNo": "",
+    "basketNo": 21,
     "boxNo": "S26120900695",
     "cjcShipNo": "",
     "itemCode": "10-26345-100",
@@ -13790,7 +13790,7 @@
     "basketType": "",
     "type": "SEA",
     "qty": "15",
-    "tray": "-",
+    "tray": 21,
     "note": ""
   }
 ]
