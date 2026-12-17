@@ -16473,7 +16473,7 @@
     "note": ""
   },
   {
-    "basketNo": "",
+    "basketNo": "no",
     "boxNo": "S26121600340",
     "cjcShipNo": "",
     "itemCode": "10-06947-100",
@@ -16488,7 +16488,7 @@
     "basketType": "",
     "type": "SEA",
     "qty": "1",
-    "tray": "-",
+    "tray": "no",
     "note": ""
   },
   {
